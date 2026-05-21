@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+STUDY_GUIDE.md
+PLAN.md
+.know/

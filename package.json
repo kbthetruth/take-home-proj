@@ -1,0 +1,25 @@
+{
+  "name": "litera-workflow-engine",
+  "version": "1.0.0",
+  "description": "Regulated AI Action Workflow Engine — take-home exercise",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "Kenneth Brown",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "tsx": "^4.19.0"
+  },
+  "dependencies": {
+    "zod": "^3.24.0"
+  }
+}
