@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+planning/
+STUDY_GUIDE.md
+.know/
